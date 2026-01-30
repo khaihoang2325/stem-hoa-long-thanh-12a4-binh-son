@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Dự án STEM – Tái chế dầu ăn thành xà phòng</title>
+
+<!-- Google Font (ổn định hơn) -->
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --green-dark:#1b5e20;
+    --green-main:#2e7d32;
+    --green-soft:#e8f5e9;
+    --blue:#1565c0;
+    --orange:#ef6c00;
+}
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    font-family: "Roboto", "Segoe UI", Arial, sans-serif;
+    background:linear-gradient(135deg,#e8f5e9,#e3f2fd);
+    margin:0;
+    padding:40px 0;
+    color:#263238;
+}
+
+.container{
+    width:90%;
+    max-width:1000px;
+    margin:auto;
+    background:#ffffff;
+    border-radius:18px;
+    padding:45px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.12);
+}
+
+.title{
+    text-align:center;
+    margin-bottom:40px;
+    line-height:1.2;
+}
+
+.title h1{
+    font-size:30px;
+    color:var(--green-dark);
+    margin-bottom:10px;
+    font-weight:700;
+}
+
+.title h2{
+    font-size:20px;
+    color:var(--green-main);
+    font-weight:500;
+}
+
+.section{
+    margin-top:40px;
+}
+
+.section h3{
+    display:inline-block;
+    background:linear-gradient(90deg,var(--green-main),var(--blue));
+    color:#fff;
+    padding:10px 24px;
+    border-radius:25px;
+    font-size:18px;
+    font-weight:500;
+}
+
+.section p{
+    margin-top:15px;
+    line-height:1.5;
+    text-align:justify;
+}
+
+.sub{
+    margin-top:25px;
+}
+
+.sub h4{
+    font-size:17px;
+    color:var(--blue);
+    margin-bottom:10px;
+    font-weight:600;
+}
+
+ul{
+    padding-left:22px;
+}
+
+li{
+    margin-bottom:8px;
+}
+
+.formula{
+    background:#fff3e0;
+    border-left:6px solid var(--orange);
+    padding:14px 18px;
+    border-radius:10px;
+    font-family: "Courier New", monospace;
+    margin:12px 0;
+}
+
+.highlight{
+    background:var(--green-soft);
+    border:2px dashed var(--green-main);
+    padding:18px;
+    border-radius:14px;
+    margin-top:15px;
+    font-weight:500;
+}
+
+.process{
+    margin-top:20px;
+}
+
+.step{
+    display:flex;
+    align-items:flex-start;
+    background:#e3f2fd;
+    padding:16px 18px;
+    border-radius:14px;
+    margin-bottom:12px;
+}
+
+.step-number{
+    min-width:36px;
+    height:36px;
+    background:var(--blue);
+    color:#fff;
+    border-radius:50%;
+    text-align:center;
+    line-height:36px;
+    font-weight:700;
+    margin-right:15px;
+}
+
+.step-text{
+    line-height:1.6;
+    font-weight:500;
+}
+
+.box{
+    background:var(--green-soft);
+    border-left:6px solid var(--green-main);
+    padding:18px 22px;
+    border-radius:12px;
+    margin-top:15px;
+}
+
+.footer{
+    margin-top:60px;
+    text-align:center;
+    font-style:italic;
+    font-weight:600;
+    color:var(--green-dark);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="title">
+        <h1><em><font color="#ed9b38">DỰ ÁN STEM MÔN HÓA HỌC</font></em></h1>
+        <h2><font color="#00bf63">TÁI CHẾ DẦU ĂN ĐÃ SỬ DỤNG THÀNH XÀ PHÒNG DÙNG TRONG SINH HOẠT</font></h2>
+        <h2><font color="#0cc0df">GIÁO VIÊN HƯỚNG DẪN: cô Lê Thị Thu Hà</font></h2>
+        <h2><font color="#8354f5">Lớp 12A4 - Trường THPT Bình Sơn</font></h2>
+    </div>
+<hr>
+    <div class="section">
+        <h3>1. Đặt vấn đề</h3>
+        <p>
+            &nbsp;&nbsp;&nbsp;&nbsp;
+            Trong đời sống sinh hoạt hằng ngày, dầu ăn là một nguyên liệu không thể thiếu trong quá trình chế biến thực phẩm. Tuy nhiên, sau khi sử dụng, dầu ăn thường bị thải bỏ trực tiếp ra môi trường, đặc biệt là đổ xuống cống rãnh hoặc đất, gây ô nhiễm nguồn nước và ảnh hưởng tiêu cực đến hệ sinh thái. Thực tế cho thấy, việc tái chế dầu ăn đã qua sử dụng vẫn còn hạn chế và chưa được áp dụng rộng rãi trong cộng đồng.
+
+        </p>
+        <p>&nbsp;&nbsp;&nbsp;&nbsp;
+             Xuất phát từ thực trạng đó, dự án “Tái chế dầu ăn đã sử dụng thành xà phòng dùng trong sinh hoạt” được thực hiện nhằm tận dụng nguồn dầu thải, biến chất thải thành sản phẩm hữu ích, góp phần bảo vệ môi trường, tiết kiệm tài nguyên và nâng cao ý thức sống xanh cho học sinh cũng như cộng đồng.
+        </p>
+    </div>
+
+    <div class="section">
+        <h3>2. Cơ sở khoa học – công nghệ – kỹ thuật</h3>
+
+        <div class="sub">
+            <h4>🔬 Khoa học (Science)</h4>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;
+                Dầu ăn đã qua sử dụng vẫn chứa thành phần chính là chất béo (Triglyceride). Khi tham gia phản ứng xà phòng hóa, chất béo sẽ phản ứng với dung dịch kiềm (NaOH) để tạo thành xà phòng và glycerol theo phương trình hóa học:
+            </p>
+            <div class="formula">
+              (RCOO)₃C₃H₅ + 3NaOH → 3RCOONa + C₃H₅(OH)₃
+            </div>
+        </div>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;
+                Sản phẩm thu được là muối natri của axit béo (xà phòng), có khả năng làm sạch nhờ cơ chế nhũ hóa, giúp loại bỏ dầu mỡ và các chất bẩn bám trên bề mặt da hoặc vật dụng.
+            </p>
+            
+        <div class="sub">
+            <h4>💻 Công nghệ (Technology)</h4>
+            <ul>
+                <li>Ứng dụng quy trình tái chế dầu thải.</li>
+                <li>Sử dụng dụng cụ đơn giản, dễ tiếp cận.</li>
+                <li>Thiết kế bao bì và nhãn mác sản phẩm.</li>
+            </ul>
+        </div>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;
+                Dự án ứng dụng quy trình tái chế dầu thải thành xà phòng thông qua các công đoạn cơ bản như lọc dầu, pha dung dịch kiềm, trộn hỗn hợp và tạo hình sản phẩm. Bên cạnh đó, sử dụng các dụng cụ đơn giản, dễ tìm như cốc đong, máy khuấy, khuôn đổ xà phòng và tận dụng nguyên liệu tự nhiên để tạo màu, mùi hương cho sản phẩm.
+                </p>
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;
+
+       Ngoài ra, việc thiết kế bao bì và nhãn mác cho xà phòng tái chế cũng được chú trọng nhằm nâng cao giá trị thẩm mỹ và khả năng ứng dụng trong thực tế.
+            </p>
+        <div class="sub">
+            <h4>⚙️ Kỹ thuật (Engineering)</h4>
+            <ul>
+                <li>Thiết kế quy trình xử lý dầu an toàn.</li>
+                <li>Tối ưu các bước lọc – pha – đổ khuôn.</li>
+                <li>Khắc phục hiện tượng tách lớp và mùi dầu cũ.</li>
+            </ul>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;
+                Ở khía cạnh kỹ thuật, dự án tập trung thiết kế quy trình xử lý dầu thải một cách an toàn, đảm bảo đúng tỉ lệ nguyên liệu và kiểm soát nhiệt độ trong suốt quá trình phản ứng. Nhóm tối ưu hóa các bước lọc – đun – pha – đổ khuôn để sản phẩm đạt chất lượng ổn định.
+Đồng thời, giải quyết các vấn đề kỹ thuật phát sinh như xà phòng quá mềm, hiện tượng tách lớp hoặc mùi dầu cũ còn sót lại, từ đó cải tiến quy trình nhằm tạo ra sản phẩm hoàn thiện hơn.
+</p>
+        </div>
+
+        <div class="sub">
+            <h4>📐 Toán học (Mathematics)</h4>
+              <p>&nbsp;&nbsp;&nbsp;&nbsp;
+        Yếu tố toán học được thể hiện thông qua việc tính toán chính xác tỉ lệ giữa các thành phần trong quá trình sản xuất xà phòng. 
+        </p>
+            <div class="highlight">
+                1000 ml dầu + 126 g NaOH + 320 ml nước + 12 g màu + 10 g hương liệu  
+                <br><strong>→ Thu được khoảng 1468 g xà phòng thành phẩm</strong>
+            </div>
+        </div>
+        <p>&nbsp;&nbsp;&nbsp;&nbsp;
+        Song song với quá trình nghiên cứu, việc phân tích và tính toán chi phí sản xuất được thực hiện để đánh giá tiềm năng thương mại hóa của sản phẩm trong tương lai.
+        </p>
+    </div>
+
+    <div class="section">
+        <h3>3. Giải pháp & Quy trình thiết kế</h3>
+
+        <div class="process">
+            <div class="step">
+                <div class="step-number">1</div>
+                <div class="step-text">Pha dung dịch kiềm (NaOH với nước) theo tỉ lệ an toàn.</div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">2</div>
+                <div class="step-text">Trộn dung dịch kiềm với dầu ăn đã được lọc sạch.</div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">3</div>
+                <div class="step-text">Đánh hỗn hợp đến khi đạt độ trace.</div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">4</div>
+                <div class="step-text">Phối trộn màu tự nhiên và hương liệu.</div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">5</div>
+                <div class="step-text">Đổ hỗn hợp vào khuôn và tạo hình.</div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">6</div>
+                <div class="step-text">Hoàn thiện xà phòng thành phẩm sau thời gian ổn định.</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h3>4. Đánh giá hiệu quả</h3>
+        <div class="box">
+            ✔ Tận dụng dầu ăn đã qua sử dụng<br>
+            ✔ Xà phòng có khả năng làm sạch tốt<br>
+            ✔ Góp phần giảm rác thải và ô nhiễm môi trường
+        </div>
+    </div>
+
+    <div class="section">
+        <h3>5. Hướng phát triển</h3>
+        <ul>
+            <li>Mở rộng mô hình tái chế trong cộng đồng.</li>
+            <li>Cải tiến mùi hương và hình thức sản phẩm.</li>
+            <li>Hướng đến thương mại hóa.</li>
+        </ul>
+        <p>&nbsp;&nbsp;&nbsp;&nbsp;
+        Trong tương lai, dự án có thể được mở rộng quy mô tái chế dầu ăn đã qua sử dụng trong cộng đồng và xã hội. Đồng thời, việc cải tiến mùi hương, hình thức sản phẩm và thiết kế bao bì sẽ góp phần nâng cao tính thẩm mỹ và sức thu hút của xà phòng. Dự án cũng hướng đến khả năng ứng dụng rộng rãi trong đời sống hằng ngày, từng bước tiến tới thương mại hóa các sản phẩm tái chế thân thiện với môi trường.
+        </p>
+    </div>
+
+    <div class="section">
+        <h3>6. Kết luận</h3>
+        <p>&nbsp;&nbsp;&nbsp;&nbsp;
+           Thông qua dự án tái chế dầu ăn đã qua sử dụng thành xà phòng thiên nhiên, đã vận dụng hiệu quả kiến thức liên môn STEM vào thực tiễn, từ đó tạo ra một sản phẩm thân thiện với môi trường và có tính ứng dụng cao. Dự án không chỉ góp phần giảm thiểu ô nhiễm môi trường do dầu thải gây ra mà còn nâng cao nhận thức của cộng đồng về bảo vệ môi trường và xây dựng lối sống xanh. Trong tương lai, dự án có thể được mở rộng quy mô trong cộng đồng, đồng thời tiếp tục cải tiến về mùi hương, hình thức sản phẩm và bao bì nhằm nâng cao giá trị thẩm mỹ và khả năng sử dụng. Với những tiềm năng đó, dự án hướng tới việc ứng dụng rộng rãi trong đời sống hằng ngày và từng bước tiến tới thương mại hóa các sản phẩm tái chế, góp phần thúc đẩy phát triển bền vững.
+        </p>
+    </div>
+<center><img src="NGÀY HỘI STEM TRƯỜNG THPT LONG THÀNH - NĂM HỌC 2025 - 202611.png" alt="Poster Hóa học" width="925" height="875"></center>
+
+    <div class="footer">
+        🌿 Mộc vẹn nguyên đất trời – An vẹn tròn tâm lành 🌿
+    </div>
+
+</div>
+
+</body>
+</html>
